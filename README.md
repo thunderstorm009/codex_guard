@@ -174,6 +174,7 @@ Each standalone guide links to the requested Poridhi module. The source pages di
 
 - [Roadmap](ROADMAP.md) — prioritized maintenance, detection, portability, and community work.
 - [Changelog](CHANGELOG.md) — versioned changes and the verification record for 0.1.0.
+- [Release Guide](docs/RELEASING.md) — installation, reproducible checks, and a release checklist.
 - [Contributing](CONTRIBUTING.md) — contribution process and good first contribution ideas.
 - [Project Status](docs/project-status.md) · [Experiment Results](docs/experiment-results.md) — dated implementation and test evidence.
 
