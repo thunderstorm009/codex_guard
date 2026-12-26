@@ -170,6 +170,15 @@ Each standalone guide links to the requested Poridhi module. The source pages di
 | [Contributing](CONTRIBUTING.md) | Change and documentation guidelines. |
 | [Project Status](docs/project-status.md) · [Experiment Results](docs/experiment-results.md) | Existing dated verification records and their scope. |
 
+## Project planning and releases
+
+- [Roadmap](ROADMAP.md) — prioritized maintenance, detection, portability, and community work.
+- [Changelog](CHANGELOG.md) — versioned changes and the verification record for 0.1.0.
+- [Contributing](CONTRIBUTING.md) — contribution process and good first contribution ideas.
+- [Project Status](docs/project-status.md) · [Experiment Results](docs/experiment-results.md) — dated implementation and test evidence.
+
+The 0.1.0 verification results are historical local results, not a fresh hosted CI result. Re-run the documented checks before relying on a new checkout or release.
+
 ## From learning to implementation
 
 CodexGuard turns ideas from secure AI-assisted development and infrastructure engineering into a concrete audit workflow: define a trust boundary, treat repository content as inert input, bound filesystem work, make container permissions explicit, and present evidence for human review. The project is an educational and practical tool, not a substitute for careful configuration review or defense in depth.
